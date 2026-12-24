@@ -1,0 +1,11 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "dreamland:font/dreamland_banner.png",
+      "ascent": 0,
+      "height": 28,
+      "chars": ["\uE000"]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ Java Edition resource pack for **DreamLandMC** (`play.dreamlandmc.net` / Paper 1
   - See `LICENSE-CompassClockFix`.
 - **Charred Rotten Flesh** custom item texture (`custom_model_data` 1001).
 - **3D Mjölnir** custom model with carved enchanting-table-style glyphs (`custom_model_data` 1002).
+- **DreamLand logo banner** as a custom bitmap font glyph (`dreamland:banner`, char `\uE000`) used by the TAB header plugin (`DreamLandTab`).
 
 ## Forced pack
 
