@@ -1,0 +1,41 @@
+# DreamLandMC Resource Pack
+
+Java Edition resource pack for **DreamLandMC** (`play.dreamlandmc.net` / Paper 1.21.10).
+
+## Contents
+
+- **Compass / clock fix** for custom Multiverse dimensions.
+  - Based on [ShaneBeee/CompassClockFix](https://github.com/ShaneBeee/CompassClockFix) (MIT).
+  - See `LICENSE-CompassClockFix`.
+- **Charred Rotten Flesh** custom item texture (`custom_model_data` 1001).
+- **3D Mjölnir** custom model with carved enchanting-table-style glyphs (`custom_model_data` 1002).
+
+## Forced pack
+
+This pack is forced on the server: Java clients must accept/download it to join. Bedrock clients
+are forced through Geyser once the Bedrock pack is added.
+
+## Build
+
+```powershell
+python build_pack.py
+```
+
+This creates `pack.zip` in the repository root and prints its SHA-1 for `server.properties`:
+
+```properties
+resource-pack=https://<username>.github.io/<repo>/pack.zip
+resource-pack-sha1=<sha1>
+resource-pack-prompt=DreamLandMC resource pack (custom items + compass/clock fix)
+require-resource-pack=true
+```
+
+## GitHub Pages
+
+Settings -> Pages -> Build and deployment -> Deploy from a branch -> `main` / `/ (root)`.
+
+Direct pack URL:
+
+```text
+https://<username>.github.io/<repo>/pack.zip
+```
