@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dreamland:plague_carrier",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dreamland/plague_carrier"
+      },
+      "geometry": {
+        "default": "geometry.dreamland.plague_carrier"
+      },
+      "animations": {
+        "idle": "animation.dreamland.plague_carrier.idle",
+        "walk": "animation.dreamland.plague_carrier.walk",
+        "chase": "animation.dreamland.plague_carrier.chase",
+        "attack": "animation.dreamland.plague_carrier.attack",
+        "hurt": "animation.dreamland.plague_carrier.hurt",
+        "death": "animation.dreamland.plague_carrier.death"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "walk": "query.is_moving"
+          },
+          {
+            "attack": "query.is_attacking"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.dreamland.plague_carrier"
+      ],
+      "spawn_egg": {
+        "base_color": "#5a2a8a",
+        "overlay_color": "#d2aaff"
+      }
+    }
+  }
+}

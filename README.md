@@ -40,3 +40,16 @@ Direct pack URL:
 ```text
 https://destuctiventity.github.io/dreamlandmc-resourcepack/pack.zip
 ```
+
+## Bedrock pack
+
+`bedrock/` contains the Bedrock Edition resource pack source (custom item icons, custom entity
+models/animations for the six DreamLand custom mobs, manifest and en_US.lang). Build it with:
+
+```powershell
+python build_bedrock_pack.py
+```
+
+This produces `DreamLandMC_Bedrock.mcpack`, which is deployed to the live Geyser
+`plugins/Geyser-Spigot/packs/` folder. Geyser item mappings live in `bedrock-mappings.json`
+(deployed as `plugins/Geyser-Spigot/custom_mappings/dreamland_items.json`).

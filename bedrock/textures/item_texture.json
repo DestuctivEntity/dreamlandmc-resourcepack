@@ -1,0 +1,26 @@
+{
+  "resource_pack_name": "dreamland_bedrock",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "dreamland:charred_rotten_flesh": {
+      "textures": [
+        "textures/items/charred_rotten_flesh"
+      ]
+    },
+    "dreamland:mjolnir": {
+      "textures": [
+        "textures/items/mjolnir"
+      ]
+    },
+    "dreamland:triple_shot_bow": {
+      "textures": [
+        "textures/items/triple_shot_bow"
+      ]
+    },
+    "dreamland:boss_spawn_egg": {
+      "textures": [
+        "textures/items/boss_spawn_egg"
+      ]
+    }
+  }
+}

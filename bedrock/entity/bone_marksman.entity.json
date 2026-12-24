@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dreamland:bone_marksman",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dreamland/bone_marksman"
+      },
+      "geometry": {
+        "default": "geometry.dreamland.bone_marksman"
+      },
+      "animations": {
+        "walk": "animation.dreamland.bone_marksman.walk",
+        "idle": "animation.dreamland.bone_marksman.idle",
+        "death": "animation.dreamland.bone_marksman.death",
+        "aim": "animation.dreamland.bone_marksman.aim",
+        "attack": "animation.dreamland.bone_marksman.attack",
+        "hurt": "animation.dreamland.bone_marksman.hurt"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "walk": "query.is_moving"
+          },
+          {
+            "attack": "query.is_attacking"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.dreamland.bone_marksman"
+      ],
+      "spawn_egg": {
+        "base_color": "#5a2a8a",
+        "overlay_color": "#d2aaff"
+      }
+    }
+  }
+}

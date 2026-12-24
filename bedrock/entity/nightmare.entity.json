@@ -1,0 +1,44 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dreamland:nightmare",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dreamland/nightmare"
+      },
+      "geometry": {
+        "default": "geometry.dreamland.nightmare"
+      },
+      "animations": {
+        "idle_fly": "animation.dreamland.nightmare.idle_fly",
+        "walk_fly": "animation.dreamland.nightmare.walk_fly",
+        "idle": "animation.dreamland.nightmare.idle",
+        "walk": "animation.dreamland.nightmare.walk",
+        "attack": "animation.dreamland.nightmare.attack",
+        "hurt": "animation.dreamland.nightmare.hurt",
+        "death": "animation.dreamland.nightmare.death"
+      },
+      "scripts": {
+        "animate": [
+          "idle_fly",
+          {
+            "walk_fly": "query.is_moving"
+          },
+          {
+            "attack": "query.is_attacking"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.dreamland.nightmare"
+      ],
+      "spawn_egg": {
+        "base_color": "#5a2a8a",
+        "overlay_color": "#d2aaff"
+      }
+    }
+  }
+}

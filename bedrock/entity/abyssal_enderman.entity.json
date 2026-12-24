@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dreamland:abyssal_enderman",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dreamland/abyssal_enderman"
+      },
+      "geometry": {
+        "default": "geometry.dreamland.abyssal_enderman"
+      },
+      "animations": {
+        "walk": "animation.dreamland.abyssal_enderman.walk",
+        "idle": "animation.dreamland.abyssal_enderman.idle",
+        "death": "animation.dreamland.abyssal_enderman.death",
+        "angry": "animation.dreamland.abyssal_enderman.angry",
+        "attack": "animation.dreamland.abyssal_enderman.attack",
+        "hurt": "animation.dreamland.abyssal_enderman.hurt"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "walk": "query.is_moving"
+          },
+          {
+            "attack": "query.is_attacking"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.dreamland.abyssal_enderman"
+      ],
+      "spawn_egg": {
+        "base_color": "#5a2a8a",
+        "overlay_color": "#d2aaff"
+      }
+    }
+  }
+}

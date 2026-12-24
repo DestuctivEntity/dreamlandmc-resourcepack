@@ -1,0 +1,42 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dreamland:cinder_creeper",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dreamland/cinder_creeper"
+      },
+      "geometry": {
+        "default": "geometry.dreamland.cinder_creeper"
+      },
+      "animations": {
+        "walk": "animation.dreamland.cinder_creeper.walk",
+        "idle": "animation.dreamland.cinder_creeper.idle",
+        "attack": "animation.dreamland.cinder_creeper.attack",
+        "hurt": "animation.dreamland.cinder_creeper.hurt",
+        "death": "animation.dreamland.cinder_creeper.death"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "walk": "query.is_moving"
+          },
+          {
+            "attack": "query.is_attacking"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.dreamland.cinder_creeper"
+      ],
+      "spawn_egg": {
+        "base_color": "#5a2a8a",
+        "overlay_color": "#d2aaff"
+      }
+    }
+  }
+}

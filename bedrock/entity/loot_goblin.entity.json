@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dreamland:loot_goblin",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/dreamland/loot_goblin"
+      },
+      "geometry": {
+        "default": "geometry.dreamland.loot_goblin"
+      },
+      "animations": {
+        "idle": "animation.dreamland.loot_goblin.idle",
+        "walk": "animation.dreamland.loot_goblin.walk",
+        "chase": "animation.dreamland.loot_goblin.chase",
+        "attack": "animation.dreamland.loot_goblin.attack",
+        "hurt": "animation.dreamland.loot_goblin.hurt",
+        "death": "animation.dreamland.loot_goblin.death"
+      },
+      "scripts": {
+        "animate": [
+          "idle",
+          {
+            "walk": "query.is_moving"
+          },
+          {
+            "attack": "query.is_attacking"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.dreamland.loot_goblin"
+      ],
+      "spawn_egg": {
+        "base_color": "#5a2a8a",
+        "overlay_color": "#d2aaff"
+      }
+    }
+  }
+}

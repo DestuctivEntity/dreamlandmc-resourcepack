@@ -1,0 +1,57 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:rotten_flesh": [
+      {
+        "type": "legacy",
+        "custom_model_data": 1001,
+        "bedrock_identifier": "dreamland:charred_rotten_flesh",
+        "display_name": "§6Charred Rotten Flesh",
+        "bedrock_options": {
+          "icon": "dreamland:charred_rotten_flesh",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:mace": [
+      {
+        "type": "legacy",
+        "custom_model_data": 1002,
+        "bedrock_identifier": "dreamland:mjolnir",
+        "display_name": "§b§lMjolnir",
+        "bedrock_options": {
+          "icon": "dreamland:mjolnir",
+          "display_handheld": true,
+          "creative_category": "equipment",
+          "creative_group": "itemGroup.name.mace"
+        }
+      }
+    ],
+    "minecraft:zombie_spawn_egg": [
+      {
+        "type": "legacy",
+        "custom_model_data": 1003,
+        "bedrock_identifier": "dreamland:boss_spawn_egg",
+        "display_name": "§c§lWild Boss Spawn Egg",
+        "bedrock_options": {
+          "icon": "dreamland:boss_spawn_egg",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:bow": [
+      {
+        "type": "legacy",
+        "custom_model_data": 1004,
+        "bedrock_identifier": "dreamland:triple_shot_bow",
+        "display_name": "§d§lTriple Shot Bow",
+        "bedrock_options": {
+          "icon": "dreamland:triple_shot_bow",
+          "display_handheld": true,
+          "creative_category": "equipment",
+          "creative_group": "itemGroup.name.bow"
+        }
+      }
+    ]
+  }
+}
