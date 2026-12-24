@@ -24,7 +24,7 @@ python build_pack.py
 This creates `pack.zip` in the repository root and prints its SHA-1 for `server.properties`:
 
 ```properties
-resource-pack=https://<username>.github.io/<repo>/pack.zip
+resource-pack=https://destuctiventity.github.io/dreamlandmc-resourcepack/pack.zip
 resource-pack-sha1=<sha1>
 resource-pack-prompt=DreamLandMC resource pack (custom items + compass/clock fix)
 require-resource-pack=true
@@ -37,5 +37,5 @@ Settings -> Pages -> Build and deployment -> Deploy from a branch -> `main` / `/
 Direct pack URL:
 
 ```text
-https://<username>.github.io/<repo>/pack.zip
+https://destuctiventity.github.io/dreamlandmc-resourcepack/pack.zip
 ```
