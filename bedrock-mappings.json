@@ -122,6 +122,62 @@
           "creative_group": "itemGroup.name.sword"
         }
       }
+    ],
+    "minecraft:diamond_helmet": [
+      {
+        "type": "legacy",
+        "custom_model_data": 2001,
+        "bedrock_identifier": "dreamland:frostbound_helmet",
+        "display_name": "Frostbound Crown",
+        "bedrock_options": {
+          "icon": "dreamland:frostbound_helmet",
+          "protection_value": 3,
+          "creative_category": "equipment",
+          "creative_group": "itemGroup.name.helmet"
+        }
+      }
+    ],
+    "minecraft:diamond_chestplate": [
+      {
+        "type": "legacy",
+        "custom_model_data": 2002,
+        "bedrock_identifier": "dreamland:frostbound_chestplate",
+        "display_name": "Frostbound Mantle",
+        "bedrock_options": {
+          "icon": "dreamland:frostbound_chestplate",
+          "protection_value": 8,
+          "creative_category": "equipment",
+          "creative_group": "itemGroup.name.chestplate"
+        }
+      }
+    ],
+    "minecraft:diamond_leggings": [
+      {
+        "type": "legacy",
+        "custom_model_data": 2003,
+        "bedrock_identifier": "dreamland:frostbound_leggings",
+        "display_name": "Frostbound Legwraps",
+        "bedrock_options": {
+          "icon": "dreamland:frostbound_leggings",
+          "protection_value": 6,
+          "creative_category": "equipment",
+          "creative_group": "itemGroup.name.leggings"
+        }
+      }
+    ],
+    "minecraft:diamond_boots": [
+      {
+        "type": "legacy",
+        "custom_model_data": 2004,
+        "bedrock_identifier": "dreamland:frostbound_boots",
+        "display_name": "Frostbound Treads",
+        "bedrock_options": {
+          "icon": "dreamland:frostbound_boots",
+          "protection_value": 3,
+          "creative_category": "equipment",
+          "creative_group": "itemGroup.name.boots"
+        }
+      }
     ]
   }
 }
