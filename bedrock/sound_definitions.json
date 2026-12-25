@@ -1,0 +1,27 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "dreamland.music.spawn1": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/music/spawn_music_1",
+          "stream": true,
+          "volume": 1.0,
+          "pitch": 1.0
+        }
+      ]
+    },
+    "dreamland.music.spawn2": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/music/spawn_music_2",
+          "stream": true,
+          "volume": 1.0,
+          "pitch": 1.0
+        }
+      ]
+    }
+  }
+}
