@@ -69,8 +69,8 @@
     ],
     "minecraft:diamond_helmet": [
       {
-        "type": "legacy",
-        "custom_model_data": 2001,
+        "type": "definition",
+        "model": "dreamland:frostbound_helmet",
         "bedrock_identifier": "dreamland:frostbound_helmet",
         "display_name": "Frostbound Crown",
         "bedrock_options": {
@@ -89,8 +89,8 @@
     ],
     "minecraft:diamond_chestplate": [
       {
-        "type": "legacy",
-        "custom_model_data": 2002,
+        "type": "definition",
+        "model": "dreamland:frostbound_chestplate",
         "bedrock_identifier": "dreamland:frostbound_chestplate",
         "display_name": "Frostbound Mantle",
         "bedrock_options": {
@@ -109,8 +109,8 @@
     ],
     "minecraft:diamond_leggings": [
       {
-        "type": "legacy",
-        "custom_model_data": 2003,
+        "type": "definition",
+        "model": "dreamland:frostbound_leggings",
         "bedrock_identifier": "dreamland:frostbound_leggings",
         "display_name": "Frostbound Legwraps",
         "bedrock_options": {
@@ -129,8 +129,8 @@
     ],
     "minecraft:diamond_boots": [
       {
-        "type": "legacy",
-        "custom_model_data": 2004,
+        "type": "definition",
+        "model": "dreamland:frostbound_boots",
         "bedrock_identifier": "dreamland:frostbound_boots",
         "display_name": "Frostbound Treads",
         "bedrock_options": {
