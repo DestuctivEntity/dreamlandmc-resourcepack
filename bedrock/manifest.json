@@ -1,12 +1,12 @@
 {
   "format_version": 2,
   "header": {
-    "name": "DreamLandMC Bedrock Pack",
-    "description": "DreamLandMC 0.2 Bedrock resources: custom items, icons, creatures",
+    "name": "DreamLand Textures (Bedrock)",
+    "description": "DreamLand Textures 32x (Prime's HD base + Visible Ores) with DreamLand custom items, creatures, portals and Spawn music.",
     "uuid": "8f8f4a15-6f5f-4d3e-9f4a-4d72d6f0b2a1",
     "version": [
       0,
-      2,
+      3,
       0
     ],
     "min_engine_version": [
@@ -21,7 +21,7 @@
       "uuid": "2f3e4d5c-6b7a-4890-8a1b-2c3d4e5f6a7b",
       "version": [
         0,
-        2,
+        3,
         0
       ]
     }
