@@ -21,6 +21,31 @@
       "textures": [
         "textures/items/boss_spawn_egg"
       ]
+    },
+    "dreamland:frostbound_helmet": {
+      "textures": [
+        "textures/items/frostbound_helmet"
+      ]
+    },
+    "dreamland:frostbound_chestplate": {
+      "textures": [
+        "textures/items/frostbound_chestplate"
+      ]
+    },
+    "dreamland:frostbound_leggings": {
+      "textures": [
+        "textures/items/frostbound_leggings"
+      ]
+    },
+    "dreamland:frostbound_boots": {
+      "textures": [
+        "textures/items/frostbound_boots"
+      ]
+    },
+    "dreamland:frostbound_sword": {
+      "textures": [
+        "textures/items/frostbound_sword"
+      ]
     }
   }
 }
