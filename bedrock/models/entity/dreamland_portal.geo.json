@@ -4,8 +4,8 @@
     {
       "description": {
         "identifier": "geometry.dreamland.portal",
-        "texture_width": 32,
-        "texture_height": 32,
+        "texture_width": 160,
+        "texture_height": 160,
         "visible_bounds_width": 6.0,
         "visible_bounds_height": 6.0,
         "visible_bounds_offset": [
@@ -41,8 +41,8 @@
                     0
                   ],
                   "uv_size": [
-                    32,
-                    32
+                    160,
+                    160
                   ]
                 },
                 "west": {
@@ -51,8 +51,8 @@
                     0
                   ],
                   "uv_size": [
-                    32,
-                    32
+                    160,
+                    160
                   ]
                 }
               }
