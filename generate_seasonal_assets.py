@@ -491,6 +491,7 @@ def patch_bedrock():
                     "creative_group": group,
                 },
             }
+            items.pop(java_item, None)
             items[f"minecraft:{java_item}"] = [entry]
         items["minecraft:diamond_sword"] = [{
             "type": "legacy",
