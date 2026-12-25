@@ -22,6 +22,17 @@
           "pitch": 1.0
         }
       ]
+    },
+    "dreamland.music.spawn3": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/music/spawn_music_3",
+          "stream": true,
+          "volume": 1.0,
+          "pitch": 1.0
+        }
+      ]
     }
   }
 }
