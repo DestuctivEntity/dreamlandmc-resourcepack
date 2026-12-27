@@ -2,12 +2,12 @@
   "format_version": 2,
   "header": {
     "name": "DreamLand Textures (Bedrock)",
-    "description": "DreamLand Textures 32x (Prime's HD base + Visible Ores) with DreamLand custom items, creatures, portals and Spawn music.",
+    "description": "DreamLand Textures (Visible Ores 32x + DreamLand custom items, creatures, portals and 7-track Spawn music).",
     "uuid": "9f7f0b47-ed3e-4ab3-b23c-efc20a544afd",
     "version": [
       0,
       3,
-      11
+      12
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         0,
         3,
-        11
+        12
       ]
     }
   ]
