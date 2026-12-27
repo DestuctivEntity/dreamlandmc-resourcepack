@@ -11,7 +11,7 @@
    - Custom items: Charred Rotten Flesh, 3D Mjolnir, Triple Shot Bow (with pulling frames), Wild Boss Spawn Egg.
    - DreamLand logo banner font (`dreamland:banner`, used by `DreamLandTab`).
    - Phantom eyes overlay, Infected luck icon, custom `en_us` names.
-   - Spawn ambient music (`dreamland.music.spawn1`–`spawn3`).
+   - Spawn ambient music (`dreamland.music.spawn1`–`spawn9`, including six 8 Bit Universe tracks).
    - Five animated Spawn portal textures (`dreamland:portal_emerald`, `iron`, `diamond`, `redstone`, `gold`), palette-swapped from the vanilla nether portal to match their block frames.
    - BetterModel custom mob models/textures under `assets/bettermodel/`.
 
